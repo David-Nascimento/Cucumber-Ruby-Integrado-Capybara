@@ -53,3 +53,4 @@ Gemfile.lock
 log/*.html
 logs/*.png
 node_modules/
+key.txt
